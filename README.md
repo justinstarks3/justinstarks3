@@ -6,7 +6,7 @@ I'm a recent graduate of the University of Illinois Urbana-Champaign with a degr
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-blue)
 ![SQL](https://img.shields.io/badge/SQL-lightgrey)
-![R](https://img.shields.io/badge/R-276DC3)
+![R](https://img.shields.io/badge/R-blue)
 
 
 ### Tools, Frameworks, and Markup Languages
@@ -15,7 +15,7 @@ I'm a recent graduate of the University of Illinois Urbana-Champaign with a degr
 ![PowerBI](https://img.shields.io/badge/PowerBI-yellow)
 ![SQLite](https://img.shields.io/badge/SQLite-blue)
 ![HTML](https://img.shields.io/badge/HTML-purple)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB)
+![RStudio](https://img.shields.io/badge/RStudio-blue)
 
 ## Feel free to connect!
 - 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINK)
