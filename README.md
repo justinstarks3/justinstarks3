@@ -6,8 +6,7 @@ I'm a recent graduate of the University of Illinois Urbana-Champaign with a degr
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-blue)
 ![SQL](https://img.shields.io/badge/SQL-lightgrey)
-![R](https://shields.io)
-
+![R](https://img.shields.io/badge/-ReactJs-61DAFB)
 
 
 ### Tools, Frameworks, and Markup Languages
