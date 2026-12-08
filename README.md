@@ -18,7 +18,7 @@ I'm a recent graduate of the University of Illinois Urbana-Champaign with a degr
 ![RStudio](https://img.shields.io/badge/RStudio-red?v=1)
 
 ## Feel free to connect!
-- 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINK)
+- 💼 [LinkedIn](https://www.linkedin.com/in/justin-starks)
   
 
 
