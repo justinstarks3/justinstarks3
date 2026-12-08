@@ -1,11 +1,12 @@
 ## About Me
-I'm a recent graduate of the University of Illinois Urbana-Champaign with a degree in Finance & Data Science. In the Fall, I'll be starting my Master's in Analytics at Georgia Tech. In the near future, I aspire to be a data scientist with a focus on finance, business processes, workforce analytics, or sports analytics! 
+I'm a recent graduate of the University of Illinois Urbana-Champaign with a degree in Finance & Data Science. Currently,  I'm pursuing my Master's in Analytics at Georgia Tech. In the near future, I aspire to be a data scientist with a focus on finance! 
 
 ---
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-blue)
 ![SQL](https://img.shields.io/badge/SQL-lightgrey)
+![R](https://img.shields.io/badge/SQL-lightred)
 
 
 ### Tools, Frameworks, and Markup Languages
